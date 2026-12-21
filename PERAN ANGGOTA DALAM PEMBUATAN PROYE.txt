@@ -1,0 +1,20 @@
+PERAN ANGGOTA DALAM PEMBUATAN PROYEK PERCOBAAN
+1. Fakhri Azakhfir
+- Bersama anggota lain menentukan topik dan konsep proyek yang akan dikerjakan.
+- Berkontribusi dalam pembuatan dan pengembangan kode program.
+- Mencari sumber referensi dan materi pendukung proyek.
+- Melakukan pengujian serta menganalisis hasil percobaan.
+- Membantu penulisan, penyuntingan, dan penyusunan laporan akhir.
+2. Akmal Muhammad
+- Bersama anggota lain menentukan topik dan konsep proyek yang akan dikerjakan.
+- Berkontribusi dalam pembuatan dan pengembangan kode program.
+- Menyusun dan menyiapkan dataset untuk pengujian.
+- Melakukan pengujian serta menganalisis hasil percobaan.
+- Mengoordinasikan dan membantu penulisan laporan proyek.
+3. Fadillah
+- Bersama anggota lain menentukan topik dan konsep proyek yang akan dikerjakan.
+- Berkontribusi dalam pembuatan dan pengembangan kode program.
+- Mencari sumber referensi dan membantu penyusunan dataset.
+- Melakukan pengujian serta menganalisis hasil percobaan.
+
+Link GitHub datasheet hasil perekaman 2 hp (realme dan Samsung) : https://github.com/AKMAL2420/PENGOLAHAN-CITRA-DIGITAL-DATASHEET.git
